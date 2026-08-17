@@ -1,0 +1,39 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "SocialMediaManager",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web, MCP, API",
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "Free",
+      "price": "0",
+      "priceCurrency": "GBP"
+    },
+    {
+      "@type": "Offer",
+      "name": "Pro",
+      "price": "29",
+      "priceCurrency": "GBP"
+    },
+    {
+      "@type": "Offer",
+      "name": "Enterprise",
+      "price": "199",
+      "priceCurrency": "GBP"
+    }
+  ],
+  "featureList": [
+    "social-ai-mcp",
+    "content-ai-mcp",
+    "EU AI Act Article 50 mapping"
+  ],
+  "url": "https://socialmediamanager.ai",
+  "provider": {
+    "@type": "Organization",
+    "name": "MEOK AI Labs",
+    "url": "https://meok.ai"
+  },
+  "description": "Social Scheduling"
+}
